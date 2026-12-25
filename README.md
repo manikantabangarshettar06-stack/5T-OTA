@@ -49,17 +49,17 @@ The 5T OTA converts a differential input voltage ($V_{id} = V_{in+} - V_{in-}$) 
 ---
 ---
 
+---
+
 ## Schematic & Simulation Waveforms
 
 ### 1. LTspice Circuit Schematic
-![5T OTA Schematic](images/circuit.png)
+![5T OTA Schematic](circuit.png)
 
 ### 2. Differential Frequency Response (Gain & Phase Margin)
-![Differential AC Bode Plot](images/diff.png)
+![Differential AC Bode Plot](diff.png)
 
 ### 3. Common-Mode Gain Response
-![Common-Mode AC Response](images/common.png)
-
-
+![Common-Mode AC Response](common.png)
 
 
