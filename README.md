@@ -62,4 +62,10 @@ The 5T OTA converts a differential input voltage ($V_{id} = V_{in+} - V_{in-}$) 
 ### 3. Common-Mode Gain Response
 ![Common-Mode AC Response](common.png)
 
+## Repository Contents
+* `README.md` — Design derivations, transistor sizing, and simulation results
+* `circuit.png` — LTspice 5T OTA schematic capture
+* `diff.png` — Differential frequency response (AC gain and phase margin)
+* `common.png` — Common-mode frequency response
+
 
