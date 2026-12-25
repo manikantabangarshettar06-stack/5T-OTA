@@ -42,7 +42,7 @@ The 5T OTA converts a differential input voltage ($V_{id} = V_{in+} - V_{in-}$) 
 ---
 
 ## Key Design Insights & Observations
-1. **Differential vs. Common-Mode Gain:** The tail node acts as an AC virtual ground for differential signals ($A_{dm} = g_{m1}(r_{o2} \parallel r_{o6})$), whereas finite tail output resistance ($r_{o4}$) and channel-length modulation in the PMOS mirror ($r_{o5}, r_{o6}$) govern the non-zero common-mode gain ($A_{cm} \approx -\frac{1}{2g_{m5}r_{o4}}$).
+1. **Differential vs. Common-Mode Gain:** The tail node acts as an AC virtual ground for differential signals , whereas finite tail output resistance ($r_{o4}$) and channel-length modulation in the PMOS mirror ($r_{o5}, r_{o6}$) govern the non-zero common-mode gain ($A_{cm} \approx -\frac{1}{2g_{m5}r_{o4}}$).
 2. **Single-Pole Dominance:** With $C_L = 1\text{ pF}$ dominating the output node and the mirror pole ($\omega_{p2} \approx g_{m5}/C_X$) pushed well past $300\text{ MHz}$, the 5T OTA achieves a near-ideal **86° phase margin** without requiring external compensation.
 3. **Slew Rate Behavior:** Under large-signal steps, one input transistor steers the full $40\ \mu\text{A}$ tail current into or out of $C_L$. The 10%–90% measurement ($33.6\text{ V/}\mu\text{s}$) is slightly lower than the ideal $I_{tail}/C_L$ limit ($40\text{ V/}\mu\text{s}$) due to mirror gate charging and the exponential settling tail near the end of the transition.
 
