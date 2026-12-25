@@ -47,5 +47,19 @@ The 5T OTA converts a differential input voltage ($V_{id} = V_{in+} - V_{in-}$) 
 3. **Slew Rate Behavior:** Under large-signal steps, one input transistor steers the full $40\ \mu\text{A}$ tail current into or out of $C_L$. The 10%–90% measurement ($33.6\text{ V/}\mu\text{s}$) is slightly lower than the ideal $I_{tail}/C_L$ limit ($40\text{ V/}\mu\text{s}$) due to mirror gate charging and the exponential settling tail near the end of the transition.
 
 ---
+---
+
+## Schematic & Simulation Waveforms
+
+### 1. LTspice Circuit Schematic
+![5T OTA Schematic](images/circuit.png)
+
+### 2. Differential Frequency Response (Gain & Phase Margin)
+![Differential AC Bode Plot](images/diff.png)
+
+### 3. Common-Mode Gain Response
+![Common-Mode AC Response](images/common.png)
+
+
 
 
